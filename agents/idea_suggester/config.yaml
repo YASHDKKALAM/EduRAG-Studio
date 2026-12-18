@@ -1,0 +1,14 @@
+name: idea_suggester
+version: 1
+model: qwen-medium
+temperature: 0.7
+context_budget_tokens:
+  instructions: 1000
+  retrieved_context: 6000
+  memory: 1500
+  output: 1500
+tools: [video_registry]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

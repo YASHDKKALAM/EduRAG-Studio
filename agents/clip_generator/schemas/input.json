@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "scene_no": {
+      "type": "integer"
+    },
+    "clip_prompt": {
+      "type": "string"
+    },
+    "reference_image": {
+      "type": "string"
+    },
+    "duration_sec": {
+      "type": "number"
+    },
+    "fps": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "job_id",
+    "scene_no",
+    "clip_prompt",
+    "reference_image",
+    "duration_sec",
+    "fps"
+  ],
+  "additionalProperties": true
+}

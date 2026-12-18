@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "idea": {
+      "type": "object"
+    },
+    "grade": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "context_chunks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "target_length_sec": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "idea",
+    "grade",
+    "subject",
+    "language",
+    "context_chunks",
+    "target_length_sec"
+  ],
+  "additionalProperties": true
+}

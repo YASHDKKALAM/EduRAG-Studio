@@ -1,0 +1,13 @@
+name: audio_sample
+version: 1
+model: tts-small
+context_budget_tokens:
+  instructions: 600
+  retrieved_context: 0
+  memory: 500
+  output: 300
+tools: [tts, music_library, asset_store]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

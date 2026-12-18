@@ -1,0 +1,14 @@
+name: retrieval
+version: 1
+model: qwen-small
+temperature: 0.0
+context_budget_tokens:
+  instructions: 500
+  retrieved_context: 0
+  memory: 500
+  output: 500
+tools: [chroma, bm25, reranker, cache]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

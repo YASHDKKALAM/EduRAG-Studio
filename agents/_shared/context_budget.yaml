@@ -1,0 +1,18 @@
+# Defaults used when an agent's config.yaml omits a value. Assumes a 16k-token model.
+model_window_tokens: 16384
+reserve_for_safety_tokens: 1000
+max_instruction_share: 0.40      # fail if instructions exceed 40% of the window
+defaults:
+  instructions: 1000
+  retrieved_context: 6000
+  memory: 1500
+  output: 2000
+retrieval:
+  initial_candidates: 50
+  after_rerank: 20
+  final_chunks: 8
+  mmr_lambda: 0.7
+  dedupe_cosine: 0.92
+  parent_weight: 0.3
+memory:
+  rolling_summary_tokens: 1500

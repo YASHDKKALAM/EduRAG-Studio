@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string"
+    },
+    "filters": {
+      "type": "object"
+    },
+    "token_budget": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "query",
+    "intent",
+    "filters",
+    "token_budget"
+  ],
+  "additionalProperties": true
+}

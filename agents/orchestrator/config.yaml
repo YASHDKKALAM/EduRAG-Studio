@@ -1,0 +1,14 @@
+name: orchestrator
+version: 1
+model: qwen-small
+temperature: 0.0
+context_budget_tokens:
+  instructions: 1000
+  retrieved_context: 0
+  memory: 1500
+  output: 500
+tools: [agent_loader, job_store, memory]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

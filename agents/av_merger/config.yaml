@@ -1,0 +1,13 @@
+name: av_merger
+version: 1
+model: none
+context_budget_tokens:
+  instructions: 600
+  retrieved_context: 0
+  memory: 2000
+  output: 500
+tools: [ffmpeg, moviepy, asset_store]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md
