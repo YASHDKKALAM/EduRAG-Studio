@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "scene_no": {
+      "type": "integer"
+    },
+    "clip_path": {
+      "type": "string"
+    },
+    "duration_sec": {
+      "type": "number"
+    },
+    "fallback_used": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "scene_no",
+    "clip_path",
+    "duration_sec",
+    "fallback_used"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "user_request": {
+      "type": "string"
+    },
+    "session_summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "job_id",
+    "user_request",
+    "session_summary"
+  ],
+  "additionalProperties": true
+}

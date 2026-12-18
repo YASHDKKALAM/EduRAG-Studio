@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "merged_video_path": {
+      "type": "string"
+    },
+    "subtitle_path": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "audio_video_drift_ms": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "merged_video_path",
+    "subtitle_path",
+    "timeline",
+    "audio_video_drift_ms"
+  ],
+  "additionalProperties": true
+}

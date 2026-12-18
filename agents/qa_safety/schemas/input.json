@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "script",
+        "video"
+      ]
+    },
+    "artifact": {
+      "type": "object"
+    },
+    "cited_chunks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "grade": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "stage",
+    "artifact",
+    "cited_chunks",
+    "grade"
+  ],
+  "additionalProperties": true
+}

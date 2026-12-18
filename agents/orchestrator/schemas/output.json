@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "intent": {
+      "enum": [
+        "suggest_ideas",
+        "generate_video",
+        "answer"
+      ]
+    },
+    "filters": {
+      "type": "object"
+    },
+    "plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_agent": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "intent",
+    "filters",
+    "plan",
+    "next_agent"
+  ],
+  "additionalProperties": true
+}

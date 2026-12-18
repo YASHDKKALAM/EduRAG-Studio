@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "scene_no": {
+      "type": "integer"
+    },
+    "image_prompt": {
+      "type": "string"
+    },
+    "style_guide": {
+      "type": "object"
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "seed": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "job_id",
+    "scene_no",
+    "image_prompt",
+    "style_guide",
+    "width",
+    "height",
+    "seed"
+  ],
+  "additionalProperties": true
+}

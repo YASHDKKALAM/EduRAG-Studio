@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "sample_text": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "grade": {
+      "type": "string"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "job_id",
+    "sample_text",
+    "language",
+    "grade",
+    "candidates"
+  ],
+  "additionalProperties": true
+}

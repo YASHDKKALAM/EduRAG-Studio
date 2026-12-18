@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "script": {
+      "type": "object"
+    },
+    "style_guide": {
+      "type": "object"
+    },
+    "aspect_ratio": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "script",
+    "style_guide",
+    "aspect_ratio"
+  ],
+  "additionalProperties": true
+}

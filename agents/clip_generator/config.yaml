@@ -1,0 +1,13 @@
+name: clip_generator
+version: 1
+model: open-source-video-model
+context_budget_tokens:
+  instructions: 800
+  retrieved_context: 0
+  memory: 1000
+  output: 500
+tools: [video_model, asset_store, ffmpeg]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

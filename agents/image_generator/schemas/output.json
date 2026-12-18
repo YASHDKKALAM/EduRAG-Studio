@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "scene_no": {
+      "type": "integer"
+    },
+    "image_path": {
+      "type": "string"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "prompt_used": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "scene_no",
+    "image_path",
+    "seed",
+    "prompt_used"
+  ],
+  "additionalProperties": true
+}

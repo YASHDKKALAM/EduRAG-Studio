@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "thumbnail_path": {
+      "type": "string"
+    },
+    "manifest_path": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "outputs",
+    "thumbnail_path",
+    "manifest_path"
+  ],
+  "additionalProperties": true
+}

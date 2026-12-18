@@ -1,0 +1,13 @@
+name: audio_generator
+version: 1
+model: tts-medium
+context_budget_tokens:
+  instructions: 600
+  retrieved_context: 0
+  memory: 500
+  output: 300
+tools: [tts, ffmpeg, asset_store]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

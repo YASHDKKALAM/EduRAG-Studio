@@ -1,0 +1,59 @@
+{
+  "input": {
+    "query": "Suggest video idea about 6th class math",
+    "filters": {
+      "grade": "Class 6",
+      "subject": "Mathematics"
+    },
+    "n": 3,
+    "chapters": [
+      {
+        "id": "g6-math-ch7",
+        "title": "Fractions"
+      },
+      {
+        "id": "g6-math-ch3",
+        "title": "Playing with Numbers"
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "g6-math-ch7-s7.3-c02",
+        "label": "[Grade 6 > Mathematics > Ch 7 Fractions > 7.3 Equivalent Fractions] [type: worked_example]",
+        "page": 112
+      },
+      {
+        "chunk_id": "g6-math-ch3-s3.4-c01",
+        "label": "[Grade 6 > Mathematics > Ch 3 Playing with Numbers > 3.4 Prime Factorisation] [type: concept]",
+        "page": 52
+      }
+    ]
+  },
+  "output": {
+    "ideas": [
+      {
+        "title": "Pizza Slices: Equivalent Fractions",
+        "hook": "Can two different slices be the same amount of pizza?",
+        "learning_objective": "Recognise equal fractions with different numerators",
+        "suggested_length_sec": 150,
+        "difficulty": "easy",
+        "score": 0.86,
+        "sources": [
+          "g6-math-ch7-s7.3-c02"
+        ]
+      },
+      {
+        "title": "Factor Trees: Breaking Numbers Apart",
+        "hook": "Every number has a secret recipe of primes.",
+        "learning_objective": "Build prime factorisations",
+        "suggested_length_sec": 180,
+        "difficulty": "medium",
+        "score": 0.79,
+        "sources": [
+          "g6-math-ch3-s3.4-c01"
+        ]
+      }
+    ],
+    "dropped_duplicates": []
+  }
+}

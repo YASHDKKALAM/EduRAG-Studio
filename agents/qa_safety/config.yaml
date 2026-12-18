@@ -1,0 +1,14 @@
+name: qa_safety
+version: 1
+model: qwen-medium
+temperature: 0.0
+context_budget_tokens:
+  instructions: 1000
+  retrieved_context: 4000
+  memory: 3000
+  output: 1000
+tools: [ffprobe, moderation_rules]
+retries: 2
+timeout_sec: 600
+instructions_file: AGENT.md
+guardrails: ../_shared/guardrails.md

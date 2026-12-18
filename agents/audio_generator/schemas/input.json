@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "voice_id": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "music_mood": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "job_id",
+    "scenes",
+    "voice_id",
+    "language",
+    "music_mood"
+  ],
+  "additionalProperties": true
+}
